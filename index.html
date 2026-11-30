@@ -1,15 +1,15 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Medical Claims</title><link rel="stylesheet" href="style.css"><link rel="icon" type="image/png" href="favicon.png"><link rel="apple-touch-icon" href="apple-touch-icon.png"></head><body><main>
-<header><a class="brand" href="./"><img src="logo.png" alt="" width="32" height="32">Medical Claims</a><nav><a href="./" aria-current="page">Home</a><a href="install.html">Install</a><a href="records.html">Records</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav></header>
-<img class="hero-logo" src="logo.png" alt="Medical Claims app icon">
-<h1>Medical Claims</h1>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>myMedClaims</title><link rel="stylesheet" href="style.css"><link rel="icon" type="image/png" href="favicon.png"><link rel="apple-touch-icon" href="apple-touch-icon.png"></head><body><main>
+<header><a class="brand" href="./"><img src="logo.png" alt="" width="32" height="32">myMedClaims</a><nav><a href="./" aria-current="page">Home</a><a href="install.html">Install</a><a href="records.html">Records</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav></header>
+<img class="hero-logo" src="logo.png" alt="myMedClaims app icon">
+<h1>myMedClaims</h1>
 <p class="lede">A Mac app that helps a household keep track of medical bills, insurance claims and reimbursements.</p>
-<p>Medical Claims runs on your own Mac. It watches a folder where you save bills and insurance statements, checks each file for full Social Security, card and bank account numbers before anything else reads it, and keeps a tracker of every visit: what was billed, what was paid, what the insurer paid back, and what to do next.</p>
+<p>myMedClaims runs on your own Mac. It watches a folder where you save bills and insurance statements, checks each file for full Social Security, card and bank account numbers before anything else reads it, and keeps a tracker of every visit: what was billed, what was paid, what the insurer paid back, and what to do next.</p>
 <p>The tracker can be an Excel file on your Mac or a Google Sheet in your own Google account. Follow-up dates and deadlines can go on a calendar the app creates in your Google Calendar. You approve every change to the tracker before it is made.</p>
 <h2 id="how">What your Mac does, and what Claude does</h2>
 <div class="split">
 <section><h3>On your Mac (no internet, no AI)</h3>
 <ol>
-<li>A file arrives in your inbox folder, or in a folder you asked the app to scan.</li>
+<li>A file arrives in your inbox folder, or in a folder you asked the app to watch.</li>
 <li>The app gets the file&rsquo;s text. A PDF made on a computer already has text in it. A scan or an iPhone photo is only a picture of words, so the Mac&rsquo;s own text recognition reads the letters first.</li>
 <li>It looks for <strong>Social Security, card and bank account numbers</strong> (and, if you turn on Extra privacy, insurance member IDs and medical account numbers).</li>
 <li>It marks the file <strong>cleared</strong>, or holds it for you to redact. Then it throws the text away.</li>
@@ -27,7 +27,7 @@
 </ul>
 <p>You check everything and send it yourself. The app keeps track of the deadline until the appeal is sent, and of the answer after.</p>
 <h2 id="perplexity">Using Perplexity instead of Claude</h2>
-<p>You can use Perplexity as your assistant instead of Claude. Everything else stays the same: the same folder, the same tracker, and the same safety scan on your Mac before any assistant reads a file. Changes still wait for your approval in the app.</p>
+<p>You can use Perplexity as your assistant instead of Claude. Everything else stays the same: the same folder, the same tracker, and the same safety check on your Mac before any assistant reads a file. Changes still wait for your approval in the app.</p>
 <p>The difference is where your files are read. Claude reads them in Anthropic&rsquo;s cloud. Perplexity&rsquo;s Mac app can keep that reading on your Mac:</p>
 <ul>
 <li><strong>Hybrid Compute:</strong> a model on your Mac handles your private files, and the cloud is used for research and planning. A privacy check on your Mac masks or keeps back names, account numbers and similar details before anything goes to the cloud.</li>
@@ -36,9 +36,9 @@
 <p><strong>What it needs:</strong> an Apple silicon Mac with macOS 15 or later, a Perplexity Pro or Max plan, and at least 24 GB of memory (Perplexity recommends 36 GB for fully local). Check yours under Apple menu &rsaquo; About This Mac.</p>
 <p><strong>Privacy setting:</strong> in Perplexity, turn off <em>AI data retention</em> (Settings &rsaquo; Preferences) so your data isn&rsquo;t used to train its models. It&rsquo;s on by default.</p>
 <p><strong>Usage:</strong> from what we&rsquo;ve seen so far (not a formal test), Perplexity seems to use up a plan&rsquo;s monthly AI allowance faster than Claude does for the same work.</p>
-<p><strong>Which to choose:</strong> if keeping your files on your Mac matters most and your Mac has the memory, choose Perplexity. Otherwise Claude is the simpler choice, and it&rsquo;s the one Medical Claims was built and tested with. To switch, choose Perplexity in the app under Settings &rsaquo; Assistant; Help &rsaquo; Setting up Perplexity walks you through the rest.</p>
+<p><strong>Which to choose:</strong> if keeping your files on your Mac matters most and your Mac has the memory, choose Perplexity. Otherwise Claude is the simpler choice, and it&rsquo;s the one myMedClaims was built and tested with. To switch, choose Perplexity in the app under Settings &rsaquo; Assistant; Help &rsaquo; Setting up Perplexity walks you through the rest.</p>
 <section class="section" id="access"><h2>Limited release <span class="badge">Invitation only</span></h2>
-<p>Medical Claims is a personal project, being tried by a small number of people we know. It is free and not currently offered for sale. Access is by invitation only, and builds are shared privately.</p>
+<p>myMedClaims is a personal project, being tried by a small number of people we know. It is free and not currently offered for sale. Access is by invitation only, and builds are shared privately.</p>
 <p>To ask about access, email <a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#104;&#101;&#108;&#108;&#111;&#64;&#109;&#121;&#109;&#101;&#100;&#99;&#108;&#97;&#105;&#109;&#115;&#46;&#99;&#111;&#109;&#63;&#115;&#117;&#98;&#106;&#101;&#99;&#116;&#61;&#77;&#101;&#100;&#105;&#99;&#97;&#108;&#32;&#67;&#108;&#97;&#105;&#109;&#115;&#32;&#97;&#99;&#99;&#101;&#115;&#115;">&#104;&#101;&#108;&#108;&#111;&#64;&#109;&#121;&#109;&#101;&#100;&#99;&#108;&#97;&#105;&#109;&#115;&#46;&#99;&#111;&#109;</a>. Please don&rsquo;t include any medical or insurance details in your email.</p>
 <p>Already invited? See <a href="install.html">how to install</a>.</p>
 </section>
