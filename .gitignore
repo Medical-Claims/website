@@ -1,0 +1,16 @@
+# Mac
+.DS_Store
+._*
+
+# Netlify (local settings from the Netlify command-line tool)
+.netlify/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Local secrets, just in case
+.env
+.env.*
