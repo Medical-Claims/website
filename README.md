@@ -14,4 +14,4 @@ Plain HTML and CSS, no build step. Netlify publishes this repo's `main` branch t
 
 The Privacy Policy and Terms are linked from the app's Google sign-in screen, so keep those two pages at the same addresses.
 
-© 2026 the myMedicalClaims project. All rights reserved.
+© 2026 the myMedClaims project. All rights reserved.
