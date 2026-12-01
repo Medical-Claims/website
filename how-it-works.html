@@ -1,0 +1,46 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>How it works - myMedClaims</title><meta name="description" content="How myMedClaims works: what your Mac checks, what Claude reads, adding files, statements with many visits, fixing a claim that comes back wrong, and using Perplexity."><link rel="stylesheet" href="style.css"><link rel="icon" type="image/png" href="favicon.png"><link rel="apple-touch-icon" href="apple-touch-icon.png"></head><body><main>
+<header><a class="brand" href="./"><img src="logo.png" alt="" width="32" height="32">myMedClaims</a><nav><a href="./">Home</a><a href="how-it-works.html" aria-current="page">How it works</a><a href="install.html">Install</a><a href="records.html">Records</a><a href="about.html">About</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav></header>
+<h1>How it works</h1>
+<p class="lede">Your Mac checks every file first. Claude reads the cleared ones and suggests changes. You approve them.</p>
+<h2 id="how">What your Mac does, and what Claude does</h2>
+<div class="split">
+<section><h3>On your Mac (no internet, no AI)</h3>
+<ol>
+<li>A file arrives in your inbox folder, or in a folder you asked the app to watch.</li>
+<li>The app gets the file&rsquo;s text. A PDF made on a computer already has text in it. A scan or an iPhone photo is only a picture of words, so the Mac&rsquo;s own text recognition reads the letters first.</li>
+<li>It looks for <strong>Social Security, card and bank account numbers</strong> (and, if you turn on Extra privacy, insurance member IDs and medical account numbers).</li>
+<li>It marks the file <strong>cleared</strong>, or holds it for you to redact. Then it throws the text away.</li>
+</ol>
+<p>That&rsquo;s all the Mac reads for. It doesn&rsquo;t pull out amounts or dates.</p></section>
+<section><h3>Claude, when you ask</h3>
+<p>Claude reads only the cleared files. It works out what each one is, the amounts and dates, and which visit it belongs to, and suggests updates to your tracker. Nothing changes until you approve.</p>
+<p><strong>Privacy in Claude.</strong> With <em>Help improve Claude</em> turned off (Settings &rsaquo; Privacy), your chats aren&rsquo;t used to train Claude, and Anthropic keeps your data for 30 days instead of five years. Chats stay in your Claude history until you delete them, and Claude&rsquo;s memory (on by default) can carry details between chats; you can turn it off under Settings &rsaquo; Your Claude.</p></section>
+</div>
+<h2 id="add">Adding files</h2>
+<p><strong>New files</strong> like a bill from the mail, a download or a scan go in with <strong>Add files&hellip;</strong>. The app places a copy in your Inbox folder and checks it right away. Or point the app at <strong>a folder you already keep</strong>: it watches that folder and its subfolders and checks new files as they arrive, without moving or changing anything.</p>
+<p>Add every bill, statement, insurer letter, receipt and payment summary, even when two look the same. Locked PDFs are fine; the app asks for the password, and it stays on your Mac. Leave out Social Security cards, tax forms, and anything with a password written on it.</p>
+<figure class="shot"><img src="folders.png" width="1200" height="764" alt="The Add files section of the Files tab, with Add files and Choose a folder buttons, what to add and leave out, and a folder the app watches." loading="lazy"><figcaption>Add files one at a time, or let the app watch a folder you already keep.</figcaption></figure>
+<h2 id="many">Statements that cover many visits</h2>
+<p>A hospital statement can list a year or more of visits. Claude adds them three at a time, oldest first, so each batch comes to you on Approvals in a size you can check. Once you&rsquo;ve answered a batch, the next one goes out with your next send. Separate files, one visit each, all go in a single send.</p>
+<h2 id="tracker">Your tracker and calendar</h2>
+<p>The tracker can be an Excel file on your Mac or a Google Sheet in your own Google account. The app backs it up before every change. Follow-up dates and appeal deadlines can go on a calendar the app creates in Google Calendar or Apple Calendar.</p>
+<h2 id="fix">When a claim comes back wrong</h2>
+<p>Each visit in the app shows where its claim stands: files, claim packet, sent, the insurer&rsquo;s answer, paid back, done. If the insurer paid less than it should, or denied the claim, that step turns orange and offers <strong>Fix this claim</strong>. It asks what went wrong:</p>
+<ul>
+<li><strong>The insurer paid less than it should, or denied it.</strong> Claude prepares an appeal packet: the letter, the insurer&rsquo;s notice, the itemized bill and anything else that supports it, with a cover sheet saying where to send it and by when.</li>
+<li><strong>The itemized bill has the wrong code or diagnosis.</strong> Claude drafts a request asking the provider&rsquo;s billing office to correct the code and send the claim again, often faster than an appeal. The full itemized bill often doesn&rsquo;t come in the mail; see <a href="records.html">Getting your records</a>.</li>
+</ul>
+<p>You check everything and send it yourself. The app keeps track of the deadline until the appeal is sent, and of the answer after.</p>
+<h2 id="perplexity">Using Perplexity instead of Claude</h2>
+<p>You can use Perplexity as your assistant instead of Claude. Everything else stays the same: the same folder, the same tracker, and the same safety check on your Mac before any assistant reads a file. Changes still wait for your approval in the app.</p>
+<p>The difference is where your files are read. Claude reads them in Anthropic&rsquo;s cloud. Perplexity&rsquo;s Mac app can keep that reading on your Mac:</p>
+<ul>
+<li><strong>Hybrid Compute:</strong> a model on your Mac handles your private files, and the cloud is used for research and planning. A privacy check on your Mac masks or keeps back names, account numbers and similar details before anything goes to the cloud.</li>
+<li><strong>Fully local:</strong> everything runs on your Mac, even offline. Files go to the cloud only if you approve.</li>
+</ul>
+<p><strong>What it needs:</strong> an Apple silicon Mac with macOS 15 or later, a Perplexity Pro or Max plan, and at least 24 GB of memory (Perplexity recommends 36 GB for fully local). Check yours under Apple menu &rsaquo; About This Mac.</p>
+<p><strong>Privacy setting:</strong> in Perplexity, turn off <em>AI data retention</em> (Settings &rsaquo; Preferences) so your data isn&rsquo;t used to train its models. It&rsquo;s on by default.</p>
+<p><strong>Usage:</strong> from what we&rsquo;ve seen so far (not a formal test), Perplexity seems to use up a plan&rsquo;s monthly AI allowance faster than Claude does for the same work.</p>
+<p><strong>Which to choose:</strong> if keeping your files on your Mac matters most and your Mac has the memory, choose Perplexity. Otherwise Claude is the simpler choice, and it&rsquo;s the one myMedClaims was built and tested with. To switch, choose Perplexity in the app under Settings &rsaquo; Assistant; Help &rsaquo; Setting up Perplexity walks you through the rest.</p>
+<footer>Questions: <a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#104;&#101;&#108;&#108;&#111;&#64;&#109;&#121;&#109;&#101;&#100;&#99;&#108;&#97;&#105;&#109;&#115;&#46;&#99;&#111;&#109;">&#104;&#101;&#108;&#108;&#111;&#64;&#109;&#121;&#109;&#101;&#100;&#99;&#108;&#97;&#105;&#109;&#115;&#46;&#99;&#111;&#109;</a></footer>
+</main></body></html>
