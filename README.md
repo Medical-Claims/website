@@ -1,6 +1,6 @@
 # mymedclaims.com
 
-The website for Medical Claims, a Mac app for people who file their own health insurance claims. About the app: [Medical-Claims/updates](https://github.com/Medical-Claims/updates).
+The website for myMedClaims, a Mac app for people who file their own health insurance claims. About the app: [Medical-Claims/updates](https://github.com/Medical-Claims/updates).
 
 Plain HTML and CSS, no build step. Netlify publishes this repo's `main` branch to [mymedclaims.com](https://mymedclaims.com): every push goes live.
 
