@@ -1,0 +1,5 @@
+# GitHub Pages: publish the site files as they are.
+# README.md is for GitHub only (it was hidden on Netlify by _redirects).
+exclude:
+  - README.md
+  - _redirects

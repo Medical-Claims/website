@@ -2,7 +2,7 @@
 
 The website for myMedClaims, a Mac app for people who file their own health insurance claims. About the app: [Medical-Claims/updates](https://github.com/Medical-Claims/updates).
 
-Plain HTML and CSS, no build step. Netlify publishes this repo's `main` branch to [mymedclaims.com](https://mymedclaims.com): every push goes live.
+Plain HTML and CSS, no build step. GitHub Pages publishes this repo's `main` branch to [mymedclaims.com](https://mymedclaims.com) (custom domain in `CNAME`; `_config.yml` keeps this README off the site): every push goes live. It moved from Netlify on Nov 30, 2026, when Netlify's free plan ran out of deploys.
 
 | Page | File |
 |---|---|
