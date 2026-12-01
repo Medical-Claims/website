@@ -70,15 +70,10 @@ footer{margin-top:48px;padding-top:var(--space-4);border-top:1px solid var(--hai
 
 .note{background:var(--brand-tint);border-radius:var(--radius-md);padding:var(--space-3) var(--space-4)}
 
-/* Desktop: a wider page with a readable text column. The header runs across the top,
-   screenshots and side-by-side panels use the extra width, and running text stays
-   about 70 characters wide so lines don't get too long to read. */
+/* Desktop: one centered column, wider than on an iPad. The header runs across the top,
+   and the text, screenshots and side-by-side panels all share the same width. */
 @media (min-width:1024px){
-  main{max-width:1120px;padding:56px 56px 80px}
+  main{max-width:calc(48rem + 112px);padding:56px 56px 80px}
   header{flex-direction:row;align-items:center;justify-content:space-between;gap:var(--space-5)}
-  h1,h2,h3,p,ol,ul,.note,.section{max-width:46rem}
-  .lede{max-width:40rem}
-  .split{max-width:none;gap:var(--space-5)}
-  .split p,.split ol,.split ul,.split h3{max-width:none}
-  .shot{max-width:920px}
+  .split{gap:var(--space-5)}
 }
